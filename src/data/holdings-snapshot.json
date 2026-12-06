@@ -683,209 +683,611 @@
       {
         "stock": "HDFC Bank Limited",
         "isin": "INE040A01034",
-        "weight": 7.63,
+        "weight": 8.09,
         "sector": "Banks"
       },
       {
         "stock": "ICICI Bank Limited",
         "isin": "INE090A01021",
-        "weight": 5.67,
+        "weight": 7.63,
         "sector": "Banks"
       },
       {
-        "stock": "Power Grid Corporation of India Limited",
-        "isin": "INE752E01010",
-        "weight": 5.58,
-        "sector": "Power"
+        "stock": "Reliance Industries Limited",
+        "isin": "INE002A01018",
+        "weight": 5.93,
+        "sector": "Petroleum Products"
       },
       {
-        "stock": "ITC Limited",
-        "isin": "INE154A01025",
-        "weight": 5.26,
-        "sector": "Diversified FMCG"
+        "stock": "Bharti Airtel Limited",
+        "isin": "INE397D01024",
+        "weight": 4.57,
+        "sector": "Telecom - Services"
       },
       {
-        "stock": "Bajaj Holdings & Investment Limited",
-        "isin": "INE118A01012",
-        "weight": 5.14,
-        "sector": "Finance"
+        "stock": "Larsen & Toubro Limited",
+        "isin": "INE018A01030",
+        "weight": 3.45,
+        "sector": "Construction"
       },
       {
-        "stock": "Coal India Limited",
-        "isin": "INE522F01014",
-        "weight": 5.02,
-        "sector": "Consumable Fuels"
+        "stock": "Infosys Limited",
+        "isin": "INE009A01021",
+        "weight": 3.19,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "State Bank of India",
+        "isin": "INE062A01020",
+        "weight": 3.03,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Axis Bank Limited",
+        "isin": "INE238A01034",
+        "weight": 2.66,
+        "sector": "Banks"
       },
       {
         "stock": "Kotak Mahindra Bank Limited",
         "isin": "INE237A01036",
-        "weight": 4.4,
+        "weight": 2.59,
         "sector": "Banks"
       },
       {
-        "stock": "HCL Technologies Limited",
-        "isin": "INE860A01027",
-        "weight": 4.15,
+        "stock": "Bajaj Finance Limited",
+        "isin": "INE296A01032",
+        "weight": 1.95,
+        "sector": "Finance"
+      },
+      {
+        "stock": "ITC Limited",
+        "isin": "INE154A01025",
+        "weight": 1.95,
+        "sector": "Diversified FMCG"
+      },
+      {
+        "stock": "Tata Consultancy Services Limited",
+        "isin": "INE467B01029",
+        "weight": 1.95,
         "sector": "IT - Software"
       },
       {
         "stock": "Mahindra & Mahindra Limited",
         "isin": "INE101A01026",
-        "weight": 3.97,
+        "weight": 1.93,
         "sector": "Automobiles"
       },
       {
-        "stock": "Infosys Limited",
-        "isin": "INE009A01021",
-        "weight": 3.29,
+        "stock": "Eternal Limited",
+        "isin": "INE758T01015",
+        "weight": 1.9,
+        "sector": "Retailing"
+      },
+      {
+        "stock": "Sun Pharmaceutical Industries Limited",
+        "isin": "INE044A01036",
+        "weight": 1.43,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "Titan Company Limited",
+        "isin": "INE280A01028",
+        "weight": 1.4,
+        "sector": "Consumer Durables"
+      },
+      {
+        "stock": "Hindustan Unilever Limited",
+        "isin": "INE030A01027",
+        "weight": 1.26,
+        "sector": "Diversified FMCG"
+      },
+      {
+        "stock": "HCL Technologies Limited",
+        "isin": "INE860A01027",
+        "weight": 1.15,
         "sector": "IT - Software"
       },
       {
-        "stock": "Axis Bank Limited",
-        "isin": "INE238A01034",
-        "weight": 2.97,
-        "sector": "Banks"
-      },
-      {
-        "stock": "Tata Consultancy Services Limited",
-        "isin": "INE467B01029",
-        "weight": 2.88,
-        "sector": "IT - Software"
-      },
-      {
-        "stock": "Bharti Airtel Limited",
-        "isin": "INE397D01024",
-        "weight": 2.8,
-        "sector": "Telecom - Services"
+        "stock": "NTPC Limited",
+        "isin": "INE733E01010",
+        "weight": 1.14,
+        "sector": "Power"
       },
       {
         "stock": "Maruti Suzuki India Limited",
         "isin": "INE585B01010",
-        "weight": 2.68,
+        "weight": 1.13,
         "sector": "Automobiles"
       },
       {
-        "stock": "Zydus Lifesciences Limited",
-        "isin": "INE010B01027",
-        "weight": 1.52,
+        "stock": "Adani Ports and Special Economic Zone Limited",
+        "isin": "INE742F01042",
+        "weight": 1.1,
+        "sector": "Transport Infrastructure"
+      },
+      {
+        "stock": "BSE Limited",
+        "isin": "INE118H01025",
+        "weight": 1.09,
+        "sector": "Capital Markets"
+      },
+      {
+        "stock": "Tata Steel Limited",
+        "isin": "INE081A01020",
+        "weight": 1.06,
+        "sector": "Ferrous Metals"
+      },
+      {
+        "stock": "Bharat Electronics Limited",
+        "isin": "INE263A01024",
+        "weight": 1.01,
+        "sector": "Aerospace & Defense"
+      },
+      {
+        "stock": "UltraTech Cement Limited",
+        "isin": "INE481G01011",
+        "weight": 1,
+        "sector": "Cement & Cement Products"
+      },
+      {
+        "stock": "Hindalco Industries Limited",
+        "isin": "INE038A01020",
+        "weight": 0.98,
+        "sector": "Non - Ferrous Metals"
+      },
+      {
+        "stock": "Divi's Laboratories Limited",
+        "isin": "INE361B01024",
+        "weight": 0.95,
         "sector": "Pharmaceuticals & Biotechnology"
       },
       {
-        "stock": "Cipla Limited",
-        "isin": "INE059A01026",
-        "weight": 1.37,
-        "sector": "Pharmaceuticals & Biotechnology"
+        "stock": "Power Grid Corporation of India Limited",
+        "isin": "INE752E01010",
+        "weight": 0.91,
+        "sector": "Power"
       },
       {
-        "stock": "Indraprastha Gas Limited",
-        "isin": "INE203G01027",
-        "weight": 1.17,
-        "sector": "Gas"
+        "stock": "JSW Steel Limited",
+        "isin": "INE019A01038",
+        "weight": 0.91,
+        "sector": "Ferrous Metals"
+      },
+      {
+        "stock": "Shriram Finance Limited",
+        "isin": "INE721A01047",
+        "weight": 0.88,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Tech Mahindra Limited",
+        "isin": "INE669C01036",
+        "weight": 0.87,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Bajaj Auto Limited",
+        "isin": "INE917I01010",
+        "weight": 0.86,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "Grasim Industries Limited",
+        "isin": "INE047A01021",
+        "weight": 0.86,
+        "sector": "Cement & Cement Products"
+      },
+      {
+        "stock": "InterGlobe Aviation Limited",
+        "isin": "INE646L01027",
+        "weight": 0.84,
+        "sector": "Transport Services"
+      },
+      {
+        "stock": "Asian Paints Limited",
+        "isin": "INE021A01026",
+        "weight": 0.8,
+        "sector": "Consumer Durables"
+      },
+      {
+        "stock": "Trent Limited",
+        "isin": "INE849A01020",
+        "weight": 0.76,
+        "sector": "Retailing"
+      },
+      {
+        "stock": "Eicher Motors Limited",
+        "isin": "INE066A01021",
+        "weight": 0.76,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "TVS Motor Company Limited",
+        "isin": "INE494B01023",
+        "weight": 0.75,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "Bajaj Finserv Limited",
+        "isin": "INE918I01026",
+        "weight": 0.74,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Coal India Limited",
+        "isin": "INE522F01014",
+        "weight": 0.71,
+        "sector": "Consumable Fuels"
+      },
+      {
+        "stock": "Hindustan Aeronautics Limited",
+        "isin": "INE066F01020",
+        "weight": 0.7,
+        "sector": "Aerospace & Defense"
+      },
+      {
+        "stock": "Oil & Natural Gas Corporation Limited",
+        "isin": "INE213A01029",
+        "weight": 0.67,
+        "sector": "Oil"
+      },
+      {
+        "stock": "Adani Enterprises Limited",
+        "isin": "INE423A01024",
+        "weight": 0.67,
+        "sector": "Metals & Minerals Trading"
+      },
+      {
+        "stock": "Apollo Hospitals Enterprise Limited",
+        "isin": "INE437A01024",
+        "weight": 0.66,
+        "sector": "Healthcare Services"
+      },
+      {
+        "stock": "Nestle India Limited",
+        "isin": "INE239A01024",
+        "weight": 0.64,
+        "sector": "Food Products"
+      },
+      {
+        "stock": "Tata Motors Ltd",
+        "isin": "INE1TAE01010",
+        "weight": 0.63,
+        "sector": "Agricultural, Commercial & Construction Vehicles"
       },
       {
         "stock": "Dr. Reddy's Laboratories Limited",
         "isin": "INE089A01031",
-        "weight": 1.12,
+        "weight": 0.63,
         "sector": "Pharmaceuticals & Biotechnology"
       },
       {
-        "stock": "Zydus Wellness Limited",
-        "isin": "INE768C01028",
-        "weight": 0.8,
+        "stock": "Adani Power Limited",
+        "isin": "INE814H01029",
+        "weight": 0.6,
+        "sector": "Power"
+      },
+      {
+        "stock": "Cipla Limited",
+        "isin": "INE059A01026",
+        "weight": 0.59,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "SBI Life Insurance Company Limited",
+        "isin": "INE123W01016",
+        "weight": 0.57,
+        "sector": "Insurance"
+      },
+      {
+        "stock": "Samvardhana Motherson International Limited",
+        "isin": "INE775A01035",
+        "weight": 0.53,
+        "sector": "Auto Components"
+      },
+      {
+        "stock": "Cholamandalam Investment and Finance Company Ltd",
+        "isin": "INE121A01024",
+        "weight": 0.52,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Torrent Pharmaceuticals Limited",
+        "isin": "INE685A01028",
+        "weight": 0.52,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "Jio Financial Services Limited",
+        "isin": "INE758E01017",
+        "weight": 0.51,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Tata Consumer Products Limited",
+        "isin": "INE192A01025",
+        "weight": 0.51,
+        "sector": "Agricultural Food & other Products"
+      },
+      {
+        "stock": "Max Healthcare Institute Limited",
+        "isin": "INE027H01010",
+        "weight": 0.49,
+        "sector": "Healthcare Services"
+      },
+      {
+        "stock": "Vedanta Aluminium Metal Limited",
+        "isin": "INE1CDF01017",
+        "weight": 0.46,
+        "sector": "Non - Ferrous Metals"
+      },
+      {
+        "stock": "Cummins India Limited",
+        "isin": "INE298A01020",
+        "weight": 0.46,
+        "sector": "Industrial Products"
+      },
+      {
+        "stock": "Tata Power Company Limited",
+        "isin": "INE245A01021",
+        "weight": 0.44,
+        "sector": "Power"
+      },
+      {
+        "stock": "Bharat Petroleum Corporation Limited",
+        "isin": "INE029A01011",
+        "weight": 0.44,
+        "sector": "Petroleum Products"
+      },
+      {
+        "stock": "HDFC Life Insurance Company Limited",
+        "isin": "INE795G01014",
+        "weight": 0.43,
+        "sector": "Insurance"
+      },
+      {
+        "stock": "Tata Motors Passenger Vehicles Limited",
+        "isin": "INE155A01022",
+        "weight": 0.42,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "CG Power and Industrial Solutions Limited",
+        "isin": "INE067A01029",
+        "weight": 0.42,
+        "sector": "Electrical Equipment"
+      },
+      {
+        "stock": "Britannia Industries Limited",
+        "isin": "INE216A01030",
+        "weight": 0.42,
         "sector": "Food Products"
       },
       {
-        "stock": "Indian Energy Exchange Limited",
-        "isin": "INE022Q01020",
-        "weight": 0.69,
+        "stock": "Wipro Limited",
+        "isin": "INE075A01022",
+        "weight": 0.41,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Varun Beverages Limited",
+        "isin": "INE200M01039",
+        "weight": 0.41,
+        "sector": "Beverages"
+      },
+      {
+        "stock": "Avenue Supermarts Limited",
+        "isin": "INE192R01011",
+        "weight": 0.39,
+        "sector": "Retailing"
+      },
+      {
+        "stock": "Indian Oil Corporation Limited",
+        "isin": "INE242A01010",
+        "weight": 0.37,
+        "sector": "Petroleum Products"
+      },
+      {
+        "stock": "HDFC Asset Management Company Limited",
+        "isin": "INE127D01025",
+        "weight": 0.36,
         "sector": "Capital Markets"
+      },
+      {
+        "stock": "Solar Industries India Limited",
+        "isin": "INE343H01029",
+        "weight": 0.35,
+        "sector": "Chemicals & Petrochemicals"
+      },
+      {
+        "stock": "Power Finance Corporation Limited",
+        "isin": "INE134E01011",
+        "weight": 0.35,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Pidilite Industries Limited",
+        "isin": "INE318A01026",
+        "weight": 0.35,
+        "sector": "Chemicals & Petrochemicals"
+      },
+      {
+        "stock": "GAIL (India) Limited",
+        "isin": "INE129A01019",
+        "weight": 0.34,
+        "sector": "Gas"
       },
       {
         "stock": "DLF Limited",
         "isin": "INE271C01023",
-        "weight": 0.64,
+        "weight": 0.34,
         "sector": "Realty"
       },
       {
-        "stock": "EID Parry India Limited",
-        "isin": "INE126A01031",
-        "weight": 0.57,
-        "sector": "Food Products"
+        "stock": "Bank of Baroda",
+        "isin": "INE028A01039",
+        "weight": 0.34,
+        "sector": "Banks"
       },
       {
-        "stock": "Petronet LNG Limited",
-        "isin": "INE347G01014",
-        "weight": 0.48,
-        "sector": "Gas"
-      },
-      {
-        "stock": "Narayana Hrudayalaya Limited",
-        "isin": "INE410P01011",
-        "weight": 0.26,
-        "sector": "Healthcare Services"
-      },
-      {
-        "stock": "Mahanagar Gas Limited",
-        "isin": "INE002S01010",
-        "weight": 0.25,
-        "sector": "Gas"
-      },
-      {
-        "stock": "Central Depository Services (India) Limited",
-        "isin": "INE736A01011",
-        "weight": 0.22,
-        "sector": "Capital Markets"
-      },
-      {
-        "stock": "CMS Info System Limited",
-        "isin": "INE925R01014",
-        "weight": 0.16,
-        "sector": "Commercial Services & Supplies"
-      },
-      {
-        "stock": "CIE Automotive India Limited",
-        "isin": "INE536H01010",
-        "weight": 0.16,
-        "sector": "Auto Components"
-      },
-      {
-        "stock": "The Great Eastern Shipping Company Limited",
-        "isin": "INE017A01032",
-        "weight": 0.11,
-        "sector": "Transport Services"
-      },
-      {
-        "stock": "Maharashtra Scooters Limited",
-        "isin": "INE288A01013",
-        "weight": 0.1,
+        "stock": "Bajaj Holdings & Investment Limited",
+        "isin": "INE118A01012",
+        "weight": 0.34,
         "sector": "Finance"
       },
       {
-        "stock": "ICRA Limited",
-        "isin": "INE725G01011",
-        "weight": 0.1,
-        "sector": "Capital Markets"
+        "stock": "Adani Energy Solutions Limited",
+        "isin": "INE931S01010",
+        "weight": 0.34,
+        "sector": "Power"
       },
       {
-        "stock": "Indus Towers Limited",
-        "isin": "INE121J01017",
-        "weight": 0.02,
+        "stock": "Adani Green Energy Limited",
+        "isin": "INE364U01010",
+        "weight": 0.33,
+        "sector": "Power"
+      },
+      {
+        "stock": "Punjab National Bank",
+        "isin": "INE160A01022",
+        "weight": 0.32,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Vedanta Limited",
+        "isin": "INE205A01025",
+        "weight": 0.32,
+        "sector": "Diversified Metals"
+      },
+      {
+        "stock": "Polycab India Limited",
+        "isin": "INE455K01017",
+        "weight": 0.32,
+        "sector": "Industrial Products"
+      },
+      {
+        "stock": "Bosch Limited",
+        "isin": "INE323A01026",
+        "weight": 0.31,
+        "sector": "Auto Components"
+      },
+      {
+        "stock": "Canara Bank",
+        "isin": "INE476A01022",
+        "weight": 0.3,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Jindal Steel Limited",
+        "isin": "INE749A01030",
+        "weight": 0.3,
+        "sector": "Ferrous Metals"
+      },
+      {
+        "stock": "LTM Limited",
+        "isin": "INE214T01019",
+        "weight": 0.3,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Union Bank of India",
+        "isin": "INE692A01016",
+        "weight": 0.27,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Hitachi Energy India Limited",
+        "isin": "INE07Y701011",
+        "weight": 0.26,
+        "sector": "Electrical Equipment"
+      },
+      {
+        "stock": "ABB India Limited",
+        "isin": "INE117A01022",
+        "weight": 0.26,
+        "sector": "Electrical Equipment"
+      },
+      {
+        "stock": "Godrej Consumer Products Limited",
+        "isin": "INE102D01028",
+        "weight": 0.25,
+        "sector": "Personal Products"
+      },
+      {
+        "stock": "Vodafone Idea Limited",
+        "isin": "INE669E01016",
+        "weight": 0.25,
         "sector": "Telecom - Services"
       },
       {
-        "stock": "Nesco Limited",
-        "isin": "INE317F01035",
-        "weight": 0.01,
-        "sector": "Commercial Services & Supplies"
+        "stock": "Zydus Lifesciences Limited",
+        "isin": "INE010B01027",
+        "weight": 0.24,
+        "sector": "Pharmaceuticals & Biotechnology"
       },
       {
-        "stock": "Swaraj Engines Limited",
-        "isin": "INE277A01016",
-        "weight": 0.01,
-        "sector": "Industrial Products"
+        "stock": "Siemens Limited",
+        "isin": "INE003A01024",
+        "weight": 0.22,
+        "sector": "Electrical Equipment"
+      },
+      {
+        "stock": "Hyundai Motor India Ltd",
+        "isin": "INE0V6F01027",
+        "weight": 0.21,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "Muthoot Finance Limited",
+        "isin": "INE414G01012",
+        "weight": 0.2,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Siemens Energy India Limited",
+        "isin": "INE1NPP01017",
+        "weight": 0.19,
+        "sector": "Electrical Equipment"
+      },
+      {
+        "stock": "Hindustan Zinc Limited",
+        "isin": "INE267A01025",
+        "weight": 0.19,
+        "sector": "Non - Ferrous Metals"
+      },
+      {
+        "stock": "Tata Capital Limited",
+        "isin": "INE976I01016",
+        "weight": 0.13,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Indian Railway Finance Corporation Limited",
+        "isin": "INE053F01010",
+        "weight": 0.13,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Mazagon Dock Shipbuilders Limited",
+        "isin": "INE249Z01020",
+        "weight": 0.1,
+        "sector": "Industrial Manufacturing"
+      },
+      {
+        "stock": "Ambuja Cements Limited",
+        "isin": "INE079A01024",
+        "weight": 0.03,
+        "sector": "Cement & Cement Products"
+      },
+      {
+        "stock": "Orient Cement Limited",
+        "isin": "INE876N01018",
+        "weight": 0.14,
+        "sector": "Cement & Cement Products"
       }
     ],
-    "holdingsDate": "2026-09-13"
+    "holdingsDate": "2026-12-06"
   },
   {
     "schemeCode": "112090",
@@ -57787,7 +58189,7 @@
   },
   {
     "schemeCode": "104138",
-    "schemeName": "DSP Ultra Short Fund - Regular Plan - Growth",
+    "schemeName": "DSP Ultra Short Term Fund - Regular Plan - Growth",
     "shortName": "DSP Ultra Short Fund",
     "category": "Equity",
     "fundHouse": "DSP Mutual Fund",
@@ -57795,211 +58197,313 @@
     "aum": null,
     "holdings": [
       {
-        "stock": "Cholamandalam Investment and Finance Co Ltd**",
-        "isin": "INE121A07SH0",
-        "weight": 1.84,
-        "sector": "ICRA AA+"
-      },
-      {
-        "stock": "Aditya Birla Renewables Ltd**",
-        "isin": "INE01QP08016",
-        "weight": 1.72,
-        "sector": "CRISIL AA"
+        "stock": "Bharti Telecom Limited**",
+        "isin": "INE403D08272",
+        "weight": 3.93,
+        "sector": "CRISIL AAA"
       },
       {
         "stock": "National Bank For Agriculture & Rural Development**",
-        "isin": "INE261F08EI9",
-        "weight": 1.71,
+        "isin": "INE261F08EK5",
+        "weight": 2.83,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08OC3",
+        "weight": 2.8,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank Of India**",
+        "isin": "INE556F08LE6",
+        "weight": 2.76,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08EK4",
+        "weight": 2.76,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07482",
+        "weight": 2.22,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited",
+        "isin": "INE296A07TJ4",
+        "weight": 1.86,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Tata Capital Housing Finance Limited**",
+        "isin": "INE033L07HY2",
+        "weight": 1.75,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank Of India**",
+        "isin": "INE556F08KU4",
+        "weight": 1.73,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Mahindra Rural Housing Finance Limited**",
+        "isin": "INE950O07545",
+        "weight": 1.69,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08FF1",
+        "weight": 1.64,
         "sector": "ICRA AAA"
       },
       {
-        "stock": "360 One Prime Ltd**",
-        "isin": "INE248U07GJ0",
-        "weight": 1.61,
-        "sector": "ICRA AA"
-      },
-      {
-        "stock": "Piramal Finance Ltd**",
-        "isin": "INE202B07JW4",
-        "weight": 1.26,
-        "sector": "ICRA AA+"
-      },
-      {
-        "stock": "Nuvama Wealth Finance Ltd**",
-        "isin": "INE918K07PY9",
-        "weight": 1.16,
-        "sector": "CARE AA"
-      },
-      {
-        "stock": "LIC Housing Finance Ltd**",
-        "isin": "INE115A07QZ8",
-        "weight": 1.13,
-        "sector": "CRISIL AAA"
-      },
-      {
-        "stock": "Nuvama Wealth and Investment Ltd**",
-        "isin": "INE523L07AS9",
-        "weight": 1.13,
-        "sector": "CARE AA"
-      },
-      {
-        "stock": "Torrent Pharmaceuticals Ltd**",
-        "isin": "INE685A07132",
-        "weight": 1.11,
-        "sector": "ICRA AA+"
-      },
-      {
-        "stock": "Bajaj Housing Finance Ltd",
-        "isin": "INE377Y07532",
-        "weight": 1.1,
-        "sector": "CRISIL AAA"
-      },
-      {
-        "stock": "Mankind Pharma Ltd**",
-        "isin": "INE634S07033",
-        "weight": 1.1,
-        "sector": "CRISIL AA+"
-      },
-      {
-        "stock": "Torrent Power Ltd**",
-        "isin": "INE813H07192",
-        "weight": 1.1,
-        "sector": "CRISIL AA+"
-      },
-      {
-        "stock": "SPR Auto Technologies Ltd**",
-        "isin": "INE526E07015",
-        "weight": 1.07,
-        "sector": "IND AA+"
-      },
-      {
-        "stock": "Piramal Finance Ltd",
-        "isin": "INE202B07JR4",
-        "weight": 0.87,
-        "sector": "CARE AA+"
-      },
-      {
-        "stock": "Adani Power Ltd**",
-        "isin": "INE814H07190",
-        "weight": 0.86,
-        "sector": "CRISIL AA"
-      },
-      {
-        "stock": "LIC Housing Finance Ltd",
-        "isin": "INE115A07PV9",
-        "weight": 0.76,
-        "sector": "CRISIL AAA"
-      },
-      {
-        "stock": "National Bank For Agriculture & Rural Development",
+        "stock": "National Bank For Agriculture & Rural Development**",
         "isin": "INE261F08EO7",
-        "weight": 0.57,
+        "weight": 1.41,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "LIC Housing Finance Ltd**",
-        "isin": "INE115A07QC7",
-        "weight": 0.56,
+        "stock": "Bharti Telecom Limited**",
+        "isin": "INE403D08306",
+        "weight": 1.26,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "Sundaram Finance Ltd**",
-        "isin": "INE660A07RU2",
-        "weight": 0.56,
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TN6",
+        "weight": 1.2,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TF2",
+        "weight": 1.15,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08FR6",
+        "weight": 1.13,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "National Bank For Agriculture & Rural Development**",
+        "isin": "INE261F08EM1",
+        "weight": 1.13,
         "sector": "ICRA AAA"
       },
       {
-        "stock": "Torrent Power Ltd**",
-        "isin": "INE813H07341",
-        "weight": 0.56,
-        "sector": "CRISIL AA+"
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07532",
+        "weight": 1.13,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "National Bank For Agriculture & Rural Development**",
+        "isin": "INE261F08CM5",
+        "weight": 1.13,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08EX7",
+        "weight": 1.12,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "LIC Housing Finance Limited**",
+        "isin": "INE115A07PV9",
+        "weight": 1.11,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08JC3",
+        "weight": 1.11,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank Of India",
+        "isin": "INE556F08LC0",
+        "weight": 1.11,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "ICICI Home Finance Co Limited**",
+        "isin": "INE071G07819",
+        "weight": 1.1,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07623",
+        "weight": 1.1,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07565",
+        "weight": 1.1,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank Of India",
+        "isin": "INE556F08KZ3",
+        "weight": 1.08,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08GD4",
+        "weight": 0.99,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Mahindra Rural Housing Finance Limited**",
+        "isin": "INE950O07511",
+        "weight": 0.98,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TW7",
+        "weight": 0.78,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "LIC Housing Finance Limited**",
+        "isin": "INE115A07MQ6",
+        "weight": 0.58,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08AA3",
+        "weight": 0.58,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TP1",
+        "weight": 0.58,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Jio Credit Limited**",
+        "isin": "INE282H07034",
+        "weight": 0.58,
+        "sector": "CRISIL AAA"
       },
       {
         "stock": "National Bank For Agriculture & Rural Development**",
         "isin": "INE261F08DV4",
-        "weight": 0.56,
+        "weight": 0.57,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "LIC Housing Finance Ltd",
-        "isin": "INE115A07PN6",
-        "weight": 0.56,
+        "stock": "Export-Import Bank Of India**",
+        "isin": "INE514E08FJ9",
+        "weight": 0.57,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "Tata Capital Ltd**",
-        "isin": "INE976I07DC3",
-        "weight": 0.55,
-        "sector": "ICRA AAA"
+        "stock": "REC Limited**",
+        "isin": "INE020B08EH0",
+        "weight": 0.57,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08NP7",
+        "weight": 0.56,
+        "sector": "CRISIL AAA"
       },
       {
         "stock": "National Bank For Agriculture & Rural Development**",
-        "isin": "INE261F08EF5",
-        "weight": 0.55,
-        "sector": "ICRA AAA"
-      },
-      {
-        "stock": "LIC Housing Finance Ltd**",
-        "isin": "INE115A07RE1",
-        "weight": 0.55,
+        "isin": "INE261F08ER0",
+        "weight": 0.56,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "Bajaj Housing Finance Ltd**",
-        "isin": "INE377Y07557",
-        "weight": 0.55,
-        "sector": "CRISIL AAA"
-      },
-      {
-        "stock": "Torrent Power Ltd**",
-        "isin": "INE813H07150",
-        "weight": 0.55,
-        "sector": "CRISIL AA+"
-      },
-      {
-        "stock": "Muthoot Finance Ltd**",
-        "isin": "INE414G07IR6",
-        "weight": 0.54,
-        "sector": "CRISIL AA+"
-      },
-      {
-        "stock": "LIC Housing Finance Ltd",
+        "stock": "LIC Housing Finance Limited**",
         "isin": "INE115A07QO2",
-        "weight": 0.54,
+        "weight": 0.56,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "Muthoot Finance Ltd**",
-        "isin": "INE414G07JF9",
-        "weight": 0.54,
-        "sector": "CRISIL AA+"
+        "stock": "REC Limited**",
+        "isin": "INE020B08FW6",
+        "weight": 0.56,
+        "sector": "ICRA AAA"
       },
       {
-        "stock": "Tata Capital Housing Finance Ltd**",
-        "isin": "INE033L07IO1",
-        "weight": 0.53,
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07300",
+        "weight": 0.56,
         "sector": "CRISIL AAA"
       },
       {
         "stock": "National Bank For Agriculture & Rural Development**",
-        "isin": "INE261F08EA6",
-        "weight": 0.23,
+        "isin": "INE261F08EH1",
+        "weight": 0.56,
         "sector": "CRISIL AAA"
       },
       {
-        "stock": "Piramal Finance Ltd**",
-        "isin": "INE516Y07519",
-        "weight": 0.23,
-        "sector": "ICRA AA+"
+        "stock": "Sundaram Finance Limited**",
+        "isin": "INE660A07RT4",
+        "weight": 0.56,
+        "sector": "ICRA AAA"
       },
       {
-        "stock": "Piramal Finance Ltd**",
-        "isin": "INE202B07JS2",
-        "weight": 0.11,
-        "sector": "CARE AA+"
+        "stock": "Mindspace Business Parks REIT**",
+        "isin": "INE0CCU07066",
+        "weight": 0.56,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Tata Capital Housing Finance Limited**",
+        "isin": "INE033L07IN3",
+        "weight": 0.56,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank Of India**",
+        "isin": "INE556F08KV2",
+        "weight": 0.55,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08NW3",
+        "weight": 0.46,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Kotak Mahindra Prime Limited**",
+        "isin": "INE916DA7TB2",
+        "weight": 0.33,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TC9",
+        "weight": 0.22,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Mahindra & Mahindra Financial Services Limited**",
+        "isin": "INE774D07VJ0",
+        "weight": 0.06,
+        "sector": "CRISIL AAA"
       }
     ],
-    "holdingsDate": "2026-08-09"
+    "holdingsDate": "2026-12-06"
   },
   {
     "schemeCode": "100077",
@@ -63574,5 +64078,647 @@
       }
     ],
     "holdingsDate": "2026-10-11"
+  },
+  {
+    "schemeCode": "112537",
+    "schemeName": "L&T Tax Saver Fund- Regular Plan - Dividend",
+    "shortName": "L&T Tax Saver Fund",
+    "category": "ELSS",
+    "fundHouse": "Unknown AMC",
+    "expenseRatio": null,
+    "aum": null,
+    "holdings": [
+      {
+        "stock": "HDFC Bank Limited",
+        "isin": "INE040A01034",
+        "weight": 7.37,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Power Grid Corporation of India Limited",
+        "isin": "INE752E01010",
+        "weight": 6.66,
+        "sector": "Power"
+      },
+      {
+        "stock": "Bajaj Holdings & Investment Limited",
+        "isin": "INE118A01012",
+        "weight": 6.64,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Coal India Limited",
+        "isin": "INE522F01014",
+        "weight": 5.88,
+        "sector": "Consumable Fuels"
+      },
+      {
+        "stock": "Kotak Mahindra Bank Limited",
+        "isin": "INE237A01036",
+        "weight": 5.18,
+        "sector": "Banks"
+      },
+      {
+        "stock": "ICICI Bank Limited",
+        "isin": "INE090A01021",
+        "weight": 5.11,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Maharashtra Scooters Limited",
+        "isin": "INE288A01013",
+        "weight": 5.06,
+        "sector": "Finance"
+      },
+      {
+        "stock": "ITC Limited",
+        "isin": "INE154A01025",
+        "weight": 5.05,
+        "sector": "Diversified FMCG"
+      },
+      {
+        "stock": "HCL Technologies Limited",
+        "isin": "INE860A01027",
+        "weight": 5.04,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Bharti Airtel Limited",
+        "isin": "INE397D01024",
+        "weight": 3.81,
+        "sector": "Telecom - Services"
+      },
+      {
+        "stock": "Infosys Limited",
+        "isin": "INE009A01021",
+        "weight": 3.71,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Axis Bank Limited",
+        "isin": "INE238A01034",
+        "weight": 3.59,
+        "sector": "Banks"
+      },
+      {
+        "stock": "Mahindra & Mahindra Limited",
+        "isin": "INE101A01026",
+        "weight": 3.36,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "Maruti Suzuki India Limited",
+        "isin": "INE585B01010",
+        "weight": 3.34,
+        "sector": "Automobiles"
+      },
+      {
+        "stock": "CCL Products (India) Limited",
+        "isin": "INE421D01022",
+        "weight": 2.41,
+        "sector": "Agricultural Food & other Products"
+      },
+      {
+        "stock": "CMS Info System Limited",
+        "isin": "INE925R01014",
+        "weight": 2.28,
+        "sector": "Commercial Services & Supplies"
+      },
+      {
+        "stock": "Tata Consultancy Services Limited",
+        "isin": "INE467B01029",
+        "weight": 2.1,
+        "sector": "IT - Software"
+      },
+      {
+        "stock": "Zydus Lifesciences Limited",
+        "isin": "INE010B01027",
+        "weight": 1.87,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "Dr. Reddy's Laboratories Limited",
+        "isin": "INE089A01031",
+        "weight": 1.52,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "West Coast Paper Mills Limited",
+        "isin": "INE976A01021",
+        "weight": 1.42,
+        "sector": "Paper, Forest & Jute Products"
+      },
+      {
+        "stock": "Cipla Limited",
+        "isin": "INE059A01026",
+        "weight": 1.4,
+        "sector": "Pharmaceuticals & Biotechnology"
+      },
+      {
+        "stock": "Seshaasai Technologies Limited",
+        "isin": "INE04VU01023",
+        "weight": 1,
+        "sector": "Financial Technology (Fintech)"
+      },
+      {
+        "stock": "Zydus Wellness Limited",
+        "isin": "INE768C01028",
+        "weight": 0.99,
+        "sector": "Food Products"
+      },
+      {
+        "stock": "DLF Limited",
+        "isin": "INE271C01023",
+        "weight": 0.89,
+        "sector": "Realty"
+      },
+      {
+        "stock": "VST Industries Limited",
+        "isin": "INE710A01016",
+        "weight": 0.79,
+        "sector": "Cigarettes & Tobacco Products"
+      },
+      {
+        "stock": "Indian Energy Exchange Limited",
+        "isin": "INE022Q01020",
+        "weight": 0.73,
+        "sector": "Capital Markets"
+      },
+      {
+        "stock": "Sharda Motor Industries Ltd.",
+        "isin": "INE597I01028",
+        "weight": 0.56,
+        "sector": "Auto Components"
+      },
+      {
+        "stock": "Indraprastha Gas Limited",
+        "isin": "INE203G01027",
+        "weight": 0.49,
+        "sector": "Gas"
+      },
+      {
+        "stock": "EID Parry India Limited",
+        "isin": "INE126A01031",
+        "weight": 0.39,
+        "sector": "Food Products"
+      },
+      {
+        "stock": "Narayana Hrudayalaya Limited",
+        "isin": "INE410P01011",
+        "weight": 0.33,
+        "sector": "Healthcare Services"
+      },
+      {
+        "stock": "Sundrop Brands Ltd",
+        "isin": "INE209A01019",
+        "weight": 0.24,
+        "sector": "Food Products"
+      },
+      {
+        "stock": "Central Depository Services (India) Limited",
+        "isin": "INE736A01011",
+        "weight": 0.24,
+        "sector": "Capital Markets"
+      },
+      {
+        "stock": "Petronet LNG Limited",
+        "isin": "INE347G01014",
+        "weight": 0.21,
+        "sector": "Gas"
+      },
+      {
+        "stock": "Swaraj Engines Limited",
+        "isin": "INE277A01016",
+        "weight": 0.2,
+        "sector": "Industrial Products"
+      },
+      {
+        "stock": "Indus Towers Limited",
+        "isin": "INE121J01017",
+        "weight": 0.1,
+        "sector": "Telecom - Services"
+      },
+      {
+        "stock": "Mahanagar Gas Limited",
+        "isin": "INE002S01010",
+        "weight": 0.1,
+        "sector": "Gas"
+      },
+      {
+        "stock": "CIE Automotive India Limited",
+        "isin": "INE536H01010",
+        "weight": 0.06,
+        "sector": "Auto Components"
+      },
+      {
+        "stock": "ICRA Limited",
+        "isin": "INE725G01011",
+        "weight": 0.05,
+        "sector": "Capital Markets"
+      },
+      {
+        "stock": "Nesco Limited",
+        "isin": "INE317F01035",
+        "weight": 0.03,
+        "sector": "Commercial Services & Supplies"
+      },
+      {
+        "stock": "Siyaram Silk Mills Limited",
+        "isin": "INE076B01028",
+        "weight": 0.02,
+        "sector": "Textiles & Apparels"
+      }
+    ],
+    "holdingsDate": "2026-12-06"
+  },
+  {
+    "schemeCode": "112487",
+    "schemeName": "L&T Conservative Hybrid Fund- Regular Plan - Growth",
+    "shortName": "L&T Conservative Hybrid Fund",
+    "category": "Hybrid",
+    "fundHouse": "Unknown AMC",
+    "expenseRatio": null,
+    "aum": null,
+    "holdings": [
+      {
+        "stock": "Petronet LNG Limited",
+        "isin": "INE347G01014",
+        "weight": 2.17,
+        "sector": "Gas"
+      },
+      {
+        "stock": "Power Grid Corporation of India Limited",
+        "isin": "INE752E01010",
+        "weight": 2.15,
+        "sector": "Power"
+      },
+      {
+        "stock": "ITC Limited",
+        "isin": "INE154A01025",
+        "weight": 2.08,
+        "sector": "Diversified FMCG"
+      },
+      {
+        "stock": "Coal India Limited",
+        "isin": "INE522F01014",
+        "weight": 1.97,
+        "sector": "Consumable Fuels"
+      },
+      {
+        "stock": "Power Finance Corporation Limited",
+        "isin": "INE134E01011",
+        "weight": 1.02,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Swaraj Engines Limited",
+        "isin": "INE277A01016",
+        "weight": 0.63,
+        "sector": "Industrial Products"
+      },
+      {
+        "stock": "Indus Towers Limited",
+        "isin": "INE121J01017",
+        "weight": 0.07,
+        "sector": "Telecom - Services"
+      }
+    ],
+    "holdingsDate": "2026-12-06"
+  },
+  {
+    "schemeCode": "104406",
+    "schemeName": "ING Dynamic Asset Allocation Fund- Growth Option",
+    "shortName": "ING Dynamic Asset Allocation Fund- Growth Option",
+    "category": "Equity",
+    "fundHouse": "Unknown AMC",
+    "expenseRatio": null,
+    "aum": null,
+    "holdings": [
+      {
+        "stock": "Petronet LNG Limited",
+        "isin": "INE347G01014",
+        "weight": 2.97,
+        "sector": "Gas"
+      },
+      {
+        "stock": "Coal India Limited",
+        "isin": "INE522F01014",
+        "weight": 2.87,
+        "sector": "Consumable Fuels"
+      },
+      {
+        "stock": "Power Grid Corporation of India Limited",
+        "isin": "INE752E01010",
+        "weight": 2.75,
+        "sector": "Power"
+      },
+      {
+        "stock": "ITC Limited",
+        "isin": "INE154A01025",
+        "weight": 2.67,
+        "sector": "Diversified FMCG"
+      },
+      {
+        "stock": "Nesco Limited",
+        "isin": "INE317F01035",
+        "weight": 1.04,
+        "sector": "Commercial Services & Supplies"
+      },
+      {
+        "stock": "Power Finance Corporation Limited",
+        "isin": "INE134E01011",
+        "weight": 1.02,
+        "sector": "Finance"
+      },
+      {
+        "stock": "Swaraj Engines Limited",
+        "isin": "INE277A01016",
+        "weight": 1,
+        "sector": "Industrial Products"
+      },
+      {
+        "stock": "VST Industries Limited",
+        "isin": "INE710A01016",
+        "weight": 0.68,
+        "sector": "Cigarettes & Tobacco Products"
+      },
+      {
+        "stock": "Indus Towers Limited",
+        "isin": "INE121J01017",
+        "weight": 0.06,
+        "sector": "Telecom - Services"
+      }
+    ],
+    "holdingsDate": "2026-12-06"
+  },
+  {
+    "schemeCode": "100528",
+    "schemeName": "Franklin India Corporate Bond Fund - Regular Plan - Growth",
+    "shortName": "Franklin India Corporate Bond Fund",
+    "category": "Equity",
+    "fundHouse": "Franklin Templeton Mutual Fund",
+    "expenseRatio": null,
+    "aum": null,
+    "holdings": [
+      {
+        "stock": "Indian Oil Corporation Limited**",
+        "isin": "INE242A08502",
+        "weight": 6.54,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "LIC Housing Finance Limited**",
+        "isin": "INE115A07PR7",
+        "weight": 5.63,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "National Bank for Agriculture and Rural Development**",
+        "isin": "INE261F08CF9",
+        "weight": 4.79,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08DT7",
+        "weight": 3.24,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Indian Railway Finance Corporation Limited**",
+        "isin": "INE053F07AB5",
+        "weight": 3.21,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Sundaram Finance Limited**",
+        "isin": "INE660A07RQ0",
+        "weight": 2.95,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Jamnagar Utilities & Power Private Limited**",
+        "isin": "INE936D07174",
+        "weight": 2.88,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08IO0",
+        "weight": 2.87,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07TG0",
+        "weight": 2.84,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07SX7",
+        "weight": 2.84,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited",
+        "isin": "INE020B08FA2",
+        "weight": 2.82,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Housing Finance Limited**",
+        "isin": "INE377Y07425",
+        "weight": 2.8,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Grid Corporation of India Limited**",
+        "isin": "INE752E07OF7",
+        "weight": 2.24,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Indian Railway Finance Corporation Limited**",
+        "isin": "INE053F07983",
+        "weight": 1.98,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Sikka Ports & Terminals Limited**",
+        "isin": "INE941D07158",
+        "weight": 1.96,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank of India**",
+        "isin": "INE556F08KN9",
+        "weight": 1.94,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "National Bank for Agriculture and Rural Development",
+        "isin": "INE261F08EF5",
+        "weight": 1.91,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "Indian Railway Finance Corporation Limited**",
+        "isin": "INE053F07AA7",
+        "weight": 1.89,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "NIIF Infrastructure Finance Limited**",
+        "isin": "INE246R07558",
+        "weight": 1.88,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08JC3",
+        "weight": 1.87,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Export-Import Bank of India**",
+        "isin": "INE514E08FP6",
+        "weight": 1.85,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Tata Capital Housing Finance Limited**",
+        "isin": "INE033L07IO1",
+        "weight": 1.84,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Sikka Ports & Terminals Limited",
+        "isin": "INE941D07166",
+        "weight": 1.56,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08IX1",
+        "weight": 1.53,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Nuclear Power Corporation Of India Limited**",
+        "isin": "INE206D08196",
+        "weight": 1.33,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Grid Corporation of India Limited**",
+        "isin": "INE752E07OG5",
+        "weight": 1.29,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07SC1",
+        "weight": 1.1,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "National Bank for Agriculture and Rural Development**",
+        "isin": "INE261F08EI9",
+        "weight": 0.99,
+        "sector": "ICRA AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank of India**",
+        "isin": "INE556F08KK5",
+        "weight": 0.99,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Mahindra & Mahindra Financial Services Limited**",
+        "isin": "INE774D07VE1",
+        "weight": 0.97,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Kotak Mahindra Prime Limited**",
+        "isin": "INE916DA7SR0",
+        "weight": 0.96,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "REC Limited**",
+        "isin": "INE020B08AH8",
+        "weight": 0.96,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank of India**",
+        "isin": "INE556F08KP4",
+        "weight": 0.95,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Tata Capital Limited**",
+        "isin": "INE976I07CT9",
+        "weight": 0.95,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank of India**",
+        "isin": "INE556F08KQ2",
+        "weight": 0.94,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Grasim Industries Limited**",
+        "isin": "INE047A08190",
+        "weight": 0.94,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Tata Capital Limited**",
+        "isin": "INE306N07NK5",
+        "weight": 0.94,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Bajaj Finance Limited**",
+        "isin": "INE296A07RZ4",
+        "weight": 0.93,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Sundaram Finance Limited**",
+        "isin": "INE660A07RY4",
+        "weight": 0.92,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Small Industries Development Bank of India",
+        "isin": "INE556F08KI9",
+        "weight": 0.92,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "Power Finance Corporation Limited**",
+        "isin": "INE134E08IT9",
+        "weight": 0.74,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "ICICI Home Finance Company Limited**",
+        "isin": "INE071G07660",
+        "weight": 0.57,
+        "sector": "CRISIL AAA"
+      },
+      {
+        "stock": "LIC Housing Finance Limited**",
+        "isin": "INE115A07LU0",
+        "weight": 0.38,
+        "sector": "CRISIL AAA"
+      }
+    ],
+    "holdingsDate": "2026-12-06"
   }
 ]
